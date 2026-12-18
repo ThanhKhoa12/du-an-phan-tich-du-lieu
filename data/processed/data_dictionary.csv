@@ -1,0 +1,39 @@
+﻿bien,kieu,don_vi,y_nghia,nguon
+listing_id,chuỗi/số,,Mã tin trên CafeLand,CafeLand
+url,chuỗi,,Đường dẫn tin,CafeLand
+title,chuỗi,,Tiêu đề tin đăng,CafeLand
+price_ty,số thực,tỷ đồng,Tổng giá rao bán (biến mục tiêu),CafeLand (đã đổi từ chữ)
+area_m2,số thực,m²,Diện tích; đã winsorize 1%/99%,CafeLand (danh sách/chi tiết/tiêu đề/mô tả)
+area_m2_raw,số thực,m²,Diện tích trước khi winsorize,CafeLand
+area_source,chuỗi,,Nơi lấy diện tích,Tự tạo
+price_per_m2_trieu,số thực,triệu đồng/m²,Đơn giá = giá / diện tích (không dùng làm feature dự đoán giá),Tự tính
+ward,chuỗi,,Phường/xã,CafeLand
+ward_group,chuỗi,,"Top phường nhiều tin, còn lại 'Khác'",Tự tạo
+city,chuỗi,,Thành phố,CafeLand
+project,chuỗi,,Tên dự án ('Không rõ dự án' nếu không có),CafeLand
+project_group,chuỗi,,"Top dự án, còn lại 'Dự án khác'",Tự tạo
+developer,chuỗi,,Chủ đầu tư,CafeLand
+project_status,chuỗi,,Tình trạng dự án,CafeLand
+bedrooms,số nguyên,phòng,Số phòng ngủ (đã điền thiếu theo nhóm phường),CafeLand
+toilets,số nguyên,phòng,Số toilet,CafeLand
+floors_building,số nguyên,tầng,Số tầng của tòa nhà,CafeLand
+floor_level,số nguyên,tầng,Căn ở tầng mấy (suy từ chữ),CafeLand
+road_width_m,số thực,m,Đường trước nhà,CafeLand
+legal,chuỗi,,Pháp lý (gốc),CafeLand
+legal_group,chuỗi,,Pháp lý gom 4 nhóm,Tự tạo
+direction,chuỗi,,Hướng nhà (bị bỏ nếu thiếu > 90%),CafeLand
+property_type,chuỗi,,Loại hình (đoán theo từ khóa),Tự tạo
+property_group,chuỗi,,"Loại hình, gộp nhóm hiếm thành 'khac'",Tự tạo
+dup_size,số nguyên,tin,Số tin cùng giá + diện tích + phường (≥ 2 là nghi đăng lại),Tự tính
+post_tier,chuỗi,,Loại tin (thường/VIP...),CafeLand
+posted_date,chuỗi,dd-mm-yyyy,Ngày đăng,CafeLand
+updated_at,số,,Mốc cập nhật tin,CafeLand
+source,chuỗi,,Nguồn dữ liệu,Cố định 'CafeLand'
+<tên>_missing,0/1,,Cờ: giá trị gốc bị thiếu trước khi điền,Tự tạo
+price_log,số thực,ln(tỷ),Log tự nhiên của giá,Tự tính
+area_log,số thực,ln(m²),Log tự nhiên của diện tích,Tự tính
+area_per_bedroom,số thực,m²/phòng,Diện tích trên mỗi phòng ngủ,Tự tính
+is_project,0/1,,1 nếu tin gắn dự án,Tự tạo
+price_segment,nhãn,,Thấp/Trung bình/Cao theo tam phân vị giá,Tự tạo
+is_high_price,0/1,,1 nếu giá > trung vị,Tự tạo
+split_group,chuỗi,,Nhóm để chia train/test (tin trùng cùng nhóm),Tự tạo
