@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+beautifulsoup4
+openpyxl
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn==1.7.2
+joblib
+jupyter
