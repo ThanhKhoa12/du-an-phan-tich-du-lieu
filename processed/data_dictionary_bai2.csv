@@ -1,0 +1,24 @@
+﻿bien,kieu,don_vi,y_nghia,nguon
+listing_id,số,,Mã tin trên CafeLand,CafeLand
+url,chuỗi,,Đường dẫn tin,CafeLand
+title,chuỗi,,Tiêu đề tin đăng,CafeLand
+price_ty,số thực,tỷ đồng,Tổng giá rao bán (đổi từ chữ '9 tỷ 251 triệu'),CafeLand
+area_m2,số thực,m²,Diện tích,CafeLand (danh sách/chi tiết/tiêu đề/mô tả)
+area_source,chuỗi,,Nơi lấy diện tích,Tự tạo
+price_per_m2_trieu,số thực,triệu đồng/m²,Đơn giá = giá / diện tích,Tự tính
+ward,chuỗi,,Phường/xã,CafeLand
+city,chuỗi,,Thành phố,CafeLand
+project,chuỗi,,Tên dự án,CafeLand
+developer,chuỗi,,Chủ đầu tư,CafeLand
+project_status,chuỗi,,Tình trạng dự án,CafeLand
+bedrooms,số nguyên,phòng,Số phòng ngủ,CafeLand
+toilets,số nguyên,phòng,Số toilet,CafeLand
+floors_building,số nguyên,tầng,Số tầng tòa nhà,CafeLand
+floor_level,số nguyên,tầng,Căn ở tầng mấy (suy từ chữ),CafeLand
+road_width_m,số thực,m,Đường trước nhà,CafeLand
+legal,chuỗi,,Pháp lý,CafeLand
+direction,chuỗi,,Hướng nhà,CafeLand
+property_type,chuỗi,,Loại hình (đoán theo từ khóa),Tự tạo
+post_tier,chuỗi,,Loại tin (thường/VIP...),CafeLand
+posted_date,chuỗi,dd-mm-yyyy,Ngày đăng,CafeLand
+updated_at,số,,Mốc cập nhật tin,CafeLand

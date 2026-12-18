@@ -1,0 +1,17 @@
+﻿bien,van_de,so_dong,cach_xu_ly,ly_do
+title,tin CHDV / nhà trọ / tòa nhà / căn hộ mini dịch vụ lẫn trong danh sách bán căn hộ,75,loại bỏ theo từ khóa trong tiêu đề,"tài sản khác bản chất (bán theo dòng tiền cho thuê), giá và diện tích không so sánh được với căn hộ để ở"
+bedrooms,giá trị > 6 phòng ngủ (tối đa thấy 123),2,đặt về thiếu rồi điền ở bước sau,"căn hộ ở không có hơn 6 phòng ngủ, đây là số phòng của nhà trọ hoặc lỗi tách chữ"
+ward_group,"113 phường, nhiều phường rất ít tin",922,"giữ 37 phường có ≥ 40 tin, còn lại gộp 'Khác'","giảm số biến one-hot, tránh nhóm quá nhỏ gây nhiễu"
+bedrooms,thiếu 7%,380,điền median theo nhóm phường (làm tròn nếu là số đếm),median bền với ngoại lai; căn cùng khu vực có đặc điểm gần nhau
+toilets,thiếu 56% (quá ngưỡng 50%),3020,"bỏ cột khỏi bộ feature, giữ cờ thiếu (_missing)","điền quá nhiều giá trị thì biến gần như do ta tự tạo ra, không phản ánh thị trường"
+floors_building,thiếu 98% (quá ngưỡng 50%),5317,"bỏ cột khỏi bộ feature, giữ cờ thiếu (_missing)","điền quá nhiều giá trị thì biến gần như do ta tự tạo ra, không phản ánh thị trường"
+floor_level,thiếu 86% (quá ngưỡng 50%),4671,"bỏ cột khỏi bộ feature, giữ cờ thiếu (_missing)","điền quá nhiều giá trị thì biến gần như do ta tự tạo ra, không phản ánh thị trường"
+road_width_m,thiếu 75% (quá ngưỡng 50%),4070,"bỏ cột khỏi bộ feature, giữ cờ thiếu (_missing)","điền quá nhiều giá trị thì biến gần như do ta tự tạo ra, không phản ánh thị trường"
+direction,95.7% không có hướng nhà,5267,bỏ cột,gần như cả cột là 'chưa rõ' nên không mang thông tin
+legal,thiếu hoặc 'Không xác định' (76%),4145,"gom thành 4 nhóm: sổ hồng/sổ đỏ, hợp đồng mua bán, khác, chưa rõ",pháp lý ảnh hưởng giá nhưng cách viết không đồng nhất; giữ nhóm 'chưa rõ' vì việc người bán không ghi cũng là một tín hiệu
+project,tin không gắn dự án (45%),2428,gán 'Không rõ dự án',tin không có dự án vẫn là thông tin (thường là tin lẻ hoặc dự án nhỏ)
+property_type,"loại hình hiếm: studio, shophouse, condotel",66,gộp thành 'khac' trong property_group (loại có < 30 tin),nhóm quá nhỏ không đủ để mô hình học hệ số ổn định
+price_per_m2_trieu,đơn giá lệch > 3 lần so với trung vị cùng dự án/phường,92,loại bỏ,"nhiều tin do lỗi trích xuất/nhập liệu (diện tích sân vườn hoặc diện tích đất bị lấy thay diện tích căn, giá ghi không khớp tiêu đề); IQR toàn thị trường không bắt được vì các lỗi này nằm trong vùng giá bình thường của khu rẻ. Hạn chế: có thể loại nhầm vài căn siêu sang, kết quả mô hình áp dụng cho tin 'thông thường'"
+price_ty,giá rất cao (penthouse/siêu sang) nhưng nhất quán với dự án,61,"GIỮ nguyên, xử lý bằng log(giá) khi mô hình hóa",đây là phân khúc có thật; loại bỏ sẽ làm mô hình không biết định giá nhóm này (IQR k=1.5 sẽ loại nhầm)
+area_m2,một số căn rất lớn,53,winsorize đuôi trên về 234 m² (phân vị 99%),"giữ số dòng, giảm ảnh hưởng của vài căn quá lớn lên hệ số hồi quy; không cắt đuôi dưới vì studio nhỏ là loại hình có thật; giá (biến mục tiêu) không bị chỉnh"
+listing,tin trùng giá + diện tích + phường (nhiều khả năng đăng lại),1137,"KHÔNG loại, chỉ gắn cờ dup_size và gom nhóm split_group",loại hết sẽ làm dữ liệu giảm sát mốc 5.000 dòng; cách chia train/test theo nhóm vẫn ngăn rò rỉ
