@@ -130,5 +130,6 @@ Claude (Anthropic) hỗ trợ soạn mã nguồn và bản nháp; ChatGPT hỗ t
 | 2 |  |  |  |
 | 3 |  |  |  |
 | 4 |  |  |  |
+| 5 |  |  |  |
 
 Giảng viên hướng dẫn: ...
