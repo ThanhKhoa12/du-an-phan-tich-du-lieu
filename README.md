@@ -169,11 +169,12 @@ Nhóm sử dụng Claude (Anthropic) để hỗ trợ soạn mã nguồn và b�
 
 ## 11. Nhóm thực hiện
 
-| STT | Họ và tên | MSSV | Công việc |
-|----|-----------|------|-----------|
-| 1 |  |  |  |
-| 2 |  |  |  |
-| 3 |  |  |  |
-| 4 |  |  |  |
+| STT | Họ và tên | MSSV |
+|----|-----------|------|
+| 1 | Nguyễn Minh Hoàng | 24707521 |
+| 2 | Lê Thanh Khoa | 24647811 |  
+| 3 | Nguyễn Thiện Nhân | 24669631 |  
+| 4 | Nguyễn Ngọc Anh Thư | 24672641 |
+| 5 | Giang Thị Lê Trân | 24744391 |
 
-Giảng viên hướng dẫn: ...
+Giảng viên hướng dẫn: Nguyễn Hữu Tình
